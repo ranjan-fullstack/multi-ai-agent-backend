@@ -1,0 +1,9 @@
+{
+  "name": "ai-portfolio-builder",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "openai": "^4.0.0"
+  }
+}
